@@ -1,0 +1,19 @@
+{
+  "schema": "jsec-project-required-checks-v1",
+  "project": "bookdetective",
+  "profile": "static-offline",
+  "required_check_ids": [
+    "source",
+    "dependency",
+    "secret",
+    "artifact",
+    "behavior",
+    "hosted-staging",
+    "rollback",
+    "browser-csp",
+    "backup-boundary",
+    "offline-migration"
+  ],
+  "owner_policy_status": "NOT_PROVISIONED",
+  "production_state": "BLOCKED_PENDING_PROTECTED_RUNNER"
+}

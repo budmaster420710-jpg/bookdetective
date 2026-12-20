@@ -1,0 +1,6 @@
+{
+  "provider": "replace-provider",
+  "account": "replace-account",
+  "service": "replace-service",
+  "environment": "replace-environment"
+}
