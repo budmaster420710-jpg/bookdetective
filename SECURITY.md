@@ -1,0 +1,7 @@
+# BookDetective release security
+The browser library belongs to its user. Treat every imported backup and offline cache as untrusted. Render previews and imported fields as text; validate the complete backup before an atomic local write. Keep employee/owner credentials, personal reading data and local backups out of the public static output.
+
+## Before each release
+- Check tracked source, secrets, applicable dependencies, the exact static artifact, and browser behavior. Include current and legacy restore, rejection without storage mutation, service-worker update, offline reload, and scanner controls. Missing checks do not become pass.
+- Validate the same exact artifact on approved staging and preserve rollback; no active or disruptive live tests. Publish only static site assets explicitly needed by the browser.
+- Render automatic deployment is disabled. Use a trusted separate reviewer and an owner-controlled release runner for a manual, exact-revision release. The verifier in `scripts/security` denies missing, skipped, stale, failed or mismatched evidence. The example policy has no trusted reviewer key and cannot authorize a release. The runner must use a maintained Python/OpenSSL implementation with Ed25519; Apple system LibreSSL is not an accepted substitute for the tested Cloud runner. A direct Render administrator or existing deploy-hook holder can bypass a local tool, so do not share or use those routes outside the controlled procedure.

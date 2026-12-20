@@ -4,4 +4,4 @@ services:
     runtime: static
     buildCommand: ""
     staticPublishPath: ./site
-    autoDeployTrigger: commit
+    autoDeployTrigger: "off"

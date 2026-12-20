@@ -1,0 +1,17 @@
+{
+  "schema": "jsec-001-policy-v1",
+  "project": "bookdetective",
+  "profile": "static-release",
+  "check_ids": [
+    "source",
+    "dependency",
+    "secret",
+    "artifact",
+    "behavior",
+    "hosted-staging",
+    "rollback"
+  ],
+  "evidence_ttl_seconds": 1800,
+  "review_ttl_seconds": 1800,
+  "reviewer_key_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}
